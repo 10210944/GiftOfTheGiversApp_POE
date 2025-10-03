@@ -2,5 +2,41 @@
     ViewData["Title"] = "Home";
 }
 
-<h1>Welcome to the Gift of the Givers Disaster Relief Application</h1>
-<p>This is the starter prototype application.</p>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Together, We Can Make a Difference 🌍</h1>
+        <p>Gift of the Givers empowers communities through compassion, relief, and action. Join us in making hope a reality.</p>
+        <a asp-controller="Volunteers" asp-action="Index" class="btn">Get Involved</a>
+    </div>
+</section>
+
+
+<section class="container features">
+    <h2>Our Key Initiatives</h2>
+    <div class="feature-grid">
+        <div class="card">
+            <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="Disaster Relief" width="80">
+            <h3>Disaster Relief</h3>
+            <p>We provide rapid, on-the-ground support to victims of natural and man-made disasters.</p>
+        </div>
+        <div class="card">
+            <img src="https://cdn-icons-png.flaticon.com/512/2947/2947961.png" alt="Healthcare" width="80">
+            <h3>Healthcare Support</h3>
+            <p>We deliver essential healthcare services and medical aid where it’s needed most.</p>
+        </div>
+        <div class="card">
+            <img src="https://cdn-icons-png.flaticon.com/512/2553/2553691.png" alt="Education" width="80">
+            <h3>Education & Empowerment</h3>
+            <p>Empowering individuals through education and skills development for a brighter future.</p>
+        </div>
+    </div>
+</section>
+
+
+<section class="cta">
+    <h2>Be the Change You Wish to See</h2>
+    <p>Your small act of kindness can bring hope to thousands. Volunteer, donate, or spread the word today!</p>
+    <a asp-controller="Donations" asp-action="Create" class="btn">Donate Now</a>
+</section>
+
