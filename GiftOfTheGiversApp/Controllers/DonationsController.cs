@@ -9,7 +9,11 @@ using GiftOfTheGiversApp.Data;
 using GiftOfTheGiversApp.Models;
 
 namespace GiftOfTheGiversApp.Controllers
+
+
+
 {
+    [Route("[controller]")]
     public class DonationsController : Controller
     {
         private readonly ApplicationDbContext _context;

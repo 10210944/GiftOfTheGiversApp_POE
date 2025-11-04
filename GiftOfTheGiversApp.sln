@@ -9,6 +9,12 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GiftOfTheGiversApp.Tests", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GiftOfTheGiversApp.Testing", "GiftOfTheGiversApp.Testing\GiftOfTheGiversApp.Testing.csproj", "{3761E6D9-41B2-41CA-BFC8-863BA1ACC709}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GiftOfTheGiversApp.IntegrationTests", "GiftOfTheGiversApp.IntegrationTests\GiftOfTheGiversApp.IntegrationTests.csproj", "{AF4E5DB2-FF5C-426F-8978-9E33EEA8C042}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GiftOfTheGiversApp.LoadTest", "GiftOfTheGiversApp.LoadTest\GiftOfTheGiversApp.LoadTest.csproj", "{0D560A23-65AE-4667-8B7E-59D6F8DA2F64}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GiftOfTheGiversApp.StressTest", "GiftOfTheGiversApp.StressTest\GiftOfTheGiversApp.StressTest.csproj", "{1E45E46E-29E9-4F19-AE76-1EC095E0365E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +33,18 @@ Global
 		{3761E6D9-41B2-41CA-BFC8-863BA1ACC709}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3761E6D9-41B2-41CA-BFC8-863BA1ACC709}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3761E6D9-41B2-41CA-BFC8-863BA1ACC709}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AF4E5DB2-FF5C-426F-8978-9E33EEA8C042}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF4E5DB2-FF5C-426F-8978-9E33EEA8C042}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF4E5DB2-FF5C-426F-8978-9E33EEA8C042}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF4E5DB2-FF5C-426F-8978-9E33EEA8C042}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D560A23-65AE-4667-8B7E-59D6F8DA2F64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D560A23-65AE-4667-8B7E-59D6F8DA2F64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D560A23-65AE-4667-8B7E-59D6F8DA2F64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D560A23-65AE-4667-8B7E-59D6F8DA2F64}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E45E46E-29E9-4F19-AE76-1EC095E0365E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E45E46E-29E9-4F19-AE76-1EC095E0365E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E45E46E-29E9-4F19-AE76-1EC095E0365E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E45E46E-29E9-4F19-AE76-1EC095E0365E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
